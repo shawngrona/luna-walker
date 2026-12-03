@@ -1,0 +1,18 @@
+{
+    "package_name": "Walker",
+    "id": "com.uaudio.walker",
+    "title": "Walker",
+    "version": "0.1.0",
+    "manufacturer": "Universal Audio",
+    "description": "A walking jazz bassist that follows LUNA's tempo. Pick a key and a form, press play, and Walker improvises an idiomatic bass line live on an instrument track, different every chorus.",
+    "categories": ["Create"],
+    "sdk_version": "3.1.2",
+    "min_luna_version": "3.1.2",
+    "engines": ["luna"],
+    "html": "index.html",
+    "target": "window",
+    "floating": true,
+    "show_with_session": false,
+    "width": 720,
+    "height": 480
+}
