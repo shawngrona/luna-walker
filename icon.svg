@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath>
+    <radialGradient id="glow" cx="0.42" cy="0.45" r="0.65">
+      <stop offset="0" stop-color="#2a2414"/>
+      <stop offset="1" stop-color="#121212"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="512" height="512" fill="url(#glow)"/>
+
+    <!-- upright bass, leaning like it's being played -->
+    <g transform="translate(-34 -4) rotate(14 256 280)">
+      <!-- endpin -->
+      <rect x="253" y="466" width="6" height="34" rx="3" fill="#F7C449"/>
+      <!-- scroll and pegs -->
+      <rect x="232" y="66" width="48" height="8" rx="4" fill="#F7C449"/>
+      <rect x="234" y="84" width="44" height="8" rx="4" fill="#F7C449"/>
+      <circle cx="256" cy="48" r="18" fill="#F7C449"/>
+      <circle cx="252" cy="45" r="6" fill="#151515"/>
+      <!-- neck -->
+      <rect x="245" y="58" width="22" height="140" rx="6" fill="#F7C449"/>
+      <!-- body: sloped shoulders, deep C-bouts, wide lower bout -->
+      <path fill="#F7C449" d="M256,186 C276,186 292,200 306,222 C326,250 338,268 336,292 C334,314 314,320 314,338 C314,354 362,368 362,414 C362,454 314,474 256,474 C198,474 150,454 150,414 C150,368 198,354 198,338 C198,320 178,314 176,292 C174,268 186,250 206,222 C220,200 236,186 256,186 Z"/>
+      <!-- fingerboard -->
+      <path fill="#151515" d="M249,70 L263,70 L269,340 L243,340 Z"/>
+      <!-- f-holes -->
+      <g fill="none" stroke="#151515" stroke-width="6" stroke-linecap="round">
+        <path d="M214,350 C204,366 228,388 216,408"/>
+        <path d="M298,350 C308,366 284,388 296,408"/>
+      </g>
+      <circle cx="214" cy="350" r="5" fill="#151515"/><circle cx="216" cy="408" r="5" fill="#151515"/>
+      <circle cx="298" cy="350" r="5" fill="#151515"/><circle cx="296" cy="408" r="5" fill="#151515"/>
+      <!-- bridge and tailpiece -->
+      <rect x="230" y="376" width="52" height="9" rx="3" fill="#151515"/>
+      <path fill="#151515" d="M244,414 L268,414 L262,458 L250,458 Z"/>
+      <!-- strings -->
+      <g stroke="#F7C449" stroke-width="2" opacity="0.9">
+        <line x1="251" y1="74" x2="249" y2="414"/>
+        <line x1="254.5" y1="74" x2="253" y2="414"/>
+        <line x1="257.5" y1="74" x2="259" y2="414"/>
+        <line x1="261" y1="74" x2="263" y2="414"/>
+      </g>
+    </g>
+
+    <!-- the walk: four quarter notes stepping up -->
+    <g fill="#F7C449">
+      <g transform="translate(350 438)"><ellipse rx="17" ry="12" transform="rotate(-22)"/><rect x="11" y="-66" width="6" height="64" rx="2"/></g>
+      <g transform="translate(384 406)"><ellipse rx="17" ry="12" transform="rotate(-22)"/><rect x="11" y="-66" width="6" height="64" rx="2"/></g>
+      <g transform="translate(418 374)"><ellipse rx="17" ry="12" transform="rotate(-22)"/><rect x="11" y="-66" width="6" height="64" rx="2"/></g>
+      <g transform="translate(452 342)"><ellipse rx="17" ry="12" transform="rotate(-22)"/><rect x="11" y="-66" width="6" height="64" rx="2"/></g>
+    </g>
+  </g>
+</svg>
